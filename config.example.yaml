@@ -1,0 +1,32 @@
+# Example configuration - every number below is an example value only,
+# replace with your own thresholds in real deployments.
+
+# Largest frame-rate spread (fps) still treated as equal.
+fps_tolerance: 0.01  # example
+
+# Example clip metadata, as a caller might collect with their own tooling.
+clips:
+  - codec: h264
+    width: 1920  # example
+    height: 1080  # example
+    fps: 30.0  # example
+    pix_fmt: yuv420p
+    color_space: bt709
+    time_base: "1/90000"
+    has_audio: true
+    audio_codec: aac
+    sample_rate: 48000  # example
+    channels: 2  # example
+    duration_seconds: 10.0  # example
+  - codec: avc1
+    width: 1920  # example
+    height: 1080  # example
+    fps: 30.0  # example
+    pix_fmt: yuv420p
+    color_space: bt709
+    time_base: "1/90000"
+    has_audio: true
+    audio_codec: mp4a
+    sample_rate: 48000  # example
+    channels: 2  # example
+    duration_seconds: 8.5  # example
